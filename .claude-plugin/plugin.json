@@ -1,0 +1,19 @@
+{
+  "name": "seatswoon",
+  "version": "1.0.0",
+  "description": "Wedding seating charts: seat a guest list at tables with keep-together and keep-apart rules.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@seatswoon.com"
+  },
+  "homepage": "https://seatswoon.com/agents",
+  "privacyPolicyUrl": "https://seatswoon.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/seatswoon-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "seatswoon",
+    "wedding-seating-chart"
+  ]
+}

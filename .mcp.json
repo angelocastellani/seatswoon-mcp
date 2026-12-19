@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seatswoon": {
+      "type": "http",
+      "url": "https://seatswoon.com/mcp?src=plugin"
+    }
+  }
+}

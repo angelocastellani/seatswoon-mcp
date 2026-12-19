@@ -1,0 +1,11 @@
+{
+  "name": "seatswoon",
+  "version": "1.0.0",
+  "description": "Wedding seating charts: seat a guest list at tables with keep-together and keep-apart rules.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "seatswoon": {
+      "httpUrl": "https://seatswoon.com/mcp?src=gemini"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "seatswoon-mcp",
+  "description": "Seatswoon: Wedding seating charts: seat a guest list at tables with keep-together and keep-apart rules.",
+  "owner": {
+    "name": "Shoshin Labs",
+    "email": "hello@seatswoon.com"
+  },
+  "plugins": [
+    {
+      "name": "seatswoon",
+      "source": "./",
+      "description": "Wedding seating charts: seat a guest list at tables with keep-together and keep-apart rules.",
+      "version": "1.0.0"
+    }
+  ]
+}
